@@ -21,7 +21,7 @@ Hey there, Thanks for visiting my profile...
 <!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF0000&width=500&separator=%3C&lines=Marvel's+Cloak+%26+Dagger)](https://git.io/typing-svg) -->
 <br>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF0000&width=500&separator=%3C&lines=Ghost+in+the+shell:+SAC+gig+2)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF0000&width=500&separator=%3C&lines=Ghost+in+the+shell:+SAC)](https://git.io/typing-svg)
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF0000&width=600&lines=Super+Dragon+Ball%3A+Heroes)](https://git.io/typing-svg)
 </details>
 
@@ -35,10 +35,9 @@ Hey there, Thanks for visiting my profile...
 
 ### About Me 🚀
 
-🌱  I’m an Anime, comics, manga fan in Final year of my Bachelors in Computer Application. </br>
-🔭  I’m currently learning about the DevOps. </br>
-⚡  I love to draw, play video game & watch cartoons and anime, Fantasy TV series and movies. </br>
-👨‍💻  I am passionate about DevOps, Automation, Drawing & I Highly enjoy learning new things. </br>
+🌱  I’m an Anime, comics, manga fan and when I am not getting time for these i am likely doing the work I am required to do as SRE 2. </br>
+⚡  I love to draw(Don't get the time now), play video game & watch cartoons and anime, Fantasy TV series and movies. </br>
+👨‍💻  I am passionate about DevOps, SRE, AI, Automation, Drawing & I Highly enjoy learning new things. </br>
 </br>
 
   
@@ -51,7 +50,7 @@ Hey there, Thanks for visiting my profile...
 
 ### Others 💻:
 
-<img src="https://skillicons.dev/icons?i=windows,linux,arch,debian,redhat,ubuntu,bash,regex,powershell,docker,kubernetes,aws,azure,gcp,openshift,postman,mysql,sqlite,gradle,maven,flask,nginx,pr,ps,svg,discord,linkedin,netlify,gherkin" alt="skills logos" />
+<img src="https://skillicons.dev/icons?i=windows,linux,arch,debian,redhat,ubuntu,cloudflare,bash,regex,powershell,docker,kubernetes,aws,azure,gcp,openshift,postman,mysql,sqlite,gradle,maven,flask,nginx,notion,pr,ps,svg,discord,linkedin,netlify,gherkin" alt="skills logos" />
 
 ### My Projects 🙌
 
