@@ -35,7 +35,7 @@ Hey there, Thanks for visiting my profile...
 
 ### About Me 🚀
 
-🌱  I’m an Anime, comics, manga fan and when I am not getting time for these i am likely doing the work I am required to do as SRE 2. </br>
+🌱  I’m an Anime, comics, manga fan and when I am not getting time for these i am likely doing the work I am required to do as SRE. </br>
 ⚡  I love to draw(Don't get the time now), play video game & watch cartoons and anime, Fantasy TV series and movies. </br>
 👨‍💻  I am passionate about DevOps, SRE, AI, Automation, Drawing & I Highly enjoy learning new things. </br>
 </br>
